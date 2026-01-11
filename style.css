@@ -1,0 +1,54 @@
+/* Base page styling (keeps your original theme) */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+/* Hero / header areas */
+.hero {
+  background: linear-gradient(135deg, #4c87ff, #1c6fd1);
+}
+
+.page-header {
+  background: #4c87ff;
+}
+
+/* Content blocks */
+.box {
+  background-color: #ffffff;
+  padding: 20px;
+  border: 2px solid #ccc;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+/* Feature tiles */
+.feature {
+  border: 1px solid #e6e6e6;
+  border-radius: 12px;
+  padding: 16px;
+  background: #ffffff;
+}
+
+/* Carousel text panes (no external images required) */
+.carousel-pane {
+  min-height: 140px;
+  background: rgba(255, 255, 255, 0.10);
+  color: #ffffff;
+}
+
+/* Make embedded iframes look cleaner */
+iframe {
+  border: 0;
+}
+
+/* Optional: keep your old .btn class usable if referenced */
+.btn-legacy {
+  display: inline-block;
+  background-color: #1c6fd1;
+  color: white;
+  padding: 8px 14px;
+  text-decoration: none;
+  border: 1px solid #124a85;
+}
